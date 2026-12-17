@@ -1,31 +1,30 @@
-# Salut, moi c’est Sid Ali 👋
+# Hi, I’m Sid Ali 👋
 
-**Étudiant à l’école 42** · login `smarouf`
-
-J’ai découvert le code avec la Piscine de 42. Mon but : comprendre la logique en profondeur, pas apprendre par cœur.
+**Student at 42**
 
 ---
 
-## 🚀 En ce moment
+## 🚀 Currently
 
-- J’apprends le **C**
-- Je travaille sur le projet **push_swap**
+- Learning **C**
 
-## 📚 Mon parcours à 42
+## 📚 My 42 journey
 
-| Projet | Ce que j’y travaille |
+| Project | What it’s about |
 |---|---|
-| Piscine | Les bases du C et du terminal |
-| Libft | Recréer ma propre bibliothèque de fonctions |
-| ft_printf | Les fonctions à nombre d’arguments variable |
-| push_swap | Les algorithmes de tri |
+| Piscine | C and terminal basics |
+| Libft | Building my own library of functions |
+| ft_printf | Variadic functions |
+| get_next_line | Reading a file line by line |
+| Born2beRoot | System administration with a Linux virtual machine |
+| push_swap | Sorting algorithms |
 
-## 🛠️ Outils
+## 🛠️ Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 🎯 Mon objectif
+## 🎯 My goal
 
-*(à compléter avec tes mots : qu’aimerais-tu construire après 42 ?)*
+*(complete in your own words: what would you like to build after 42?)*
